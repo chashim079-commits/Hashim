@@ -1,0 +1,6 @@
+{
+  "name": "Apex Velocity",
+  "description": "High-speed 3D procedural arcade highway racing game with drift nitro boost, 16 progressive missions, custom supercars garage, 3 visual themes, and synthesized audio.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
